@@ -1,0 +1,13 @@
+Productos en carrito: 2
+Producto: Sony vaio i5
+Sony eliminado
+Confirmación compra:
+Thank you for your purchase!
+
+Id: 1252523
+Amount: 360 USD
+Card Number: 123456789
+Name: Ana QA
+Date: 1/2/2026
+
+OK
